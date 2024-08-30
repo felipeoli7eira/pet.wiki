@@ -1,0 +1,4 @@
+- agrupamento por contexto
+- fazer a injeção de dependência no service provider
+- não usar static
+- contratos: repository
